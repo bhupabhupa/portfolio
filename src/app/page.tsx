@@ -62,9 +62,9 @@ const earlyJobs = experience.filter((j) => j.early);
 const earlyYears = earlyJobs.flatMap((j) => j.period.match(/\d{4}/g) ?? []).map(Number);
 const earlyRange = earlyYears.length ? `${Math.min(...earlyYears)} – ${Math.max(...earlyYears)}` : "";
 
-/** Splits "~60%" into ["~", "60", "%"] so the number can carry the weight. */
+/** Splits "17+" into ["", "17", "+"] (ranges like "1–3" stay whole) so the number can carry the weight. */
 function splitStat(value: string) {
-  const m = value.match(/^(\D*)(\d[\d.,]*)(.*)$/);
+  const m = value.match(/^(\D*)(\d[\d.,–]*)(.*)$/);
   return m ? [m[1], m[2], m[3]] : ["", value, ""];
 }
 

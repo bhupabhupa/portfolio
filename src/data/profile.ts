@@ -26,7 +26,7 @@ export const stats = [
   { value: "17+", label: "Years building software" },
   { value: "15+", label: "Engineers led" },
   { value: "20+", label: "Enterprise pharma customers" },
-  { value: "~60%", label: "Faster code reviews with AI" },
+  { value: "1–3", label: "Review rounds per PR with AI, down from 3–5" },
 ];
 
 export type Job = {
@@ -59,7 +59,7 @@ export const experience: Job[] = [
       "Built and operated the CI/CD release-candidate pipeline: packaging, versioned tagging and publishing of artifacts and Helm charts to AWS S3 for Kubernetes deployments.",
       "Designed Node.js / Express services and REST APIs for platform features and laboratory instrument integrations.",
       "Established PR review standards and mentored engineers; primary technical interface for product, QA and customer stakeholders.",
-      "Drove AI adoption across the SDLC (AI-assisted review, unit-test generation, API docs), cutting code review cycle time by ~60%.",
+      "Drove AI adoption across the SDLC (AI-assisted review, unit-test generation, API docs); review rounds per pull request fell from 3–5 to 1–3.",
     ],
   },
   {
@@ -165,9 +165,9 @@ export const projects: Project[] = [
   {
     title: "AI-assisted SDLC",
     org: "Scitara",
-    metrics: [{ value: "~60%", label: "faster review cycles" }],
+    metrics: [{ value: "1–3", label: "review rounds per PR, down from 3–5" }],
     description:
-      "Rolled out AI-assisted code review, unit-test generation and API documentation across the team, cutting review cycle time by ~60%.",
+      "Rolled out AI-assisted code review, unit-test generation and API documentation across the team; review rounds per pull request fell from 3–5 to 1–3.",
     tags: ["Claude Code", "Cursor", "Copilot"],
   },
   {
@@ -343,7 +343,7 @@ export const principles: { icon: "delivery" | "quality" | "stakeholders" | "ai";
   {
     icon: "ai",
     title: "AI across the SDLC",
-    body: "Rolled out AI-assisted code review, unit-test generation and API documentation, cutting review cycle time by ~60%.",
+    body: "Rolled out AI-assisted code review, unit-test generation and API documentation; review rounds per pull request fell from 3–5 to 1–3.",
   },
 ];
 
